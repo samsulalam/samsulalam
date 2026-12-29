@@ -20,8 +20,8 @@ Thank you for supporting my work! Together, we can create something amazing. �
 
 ## 😄 About Me
 
-- 👨‍🏫 Vocational teacher in **SMKN 1 Sagaranten**
-- 🎓 Pursuing a **Master’s Degree in Data Science**  
+- 👨‍🏫 **Vocational High School Teacher** (Public School)
+- 🎓 **Master of Science (M.Sc.) in Data Science**  
 - 🏢 Commissioner at a **PT. Midas Reka Telesis**
 - 💡 Passionate about **AI and Data Scientist**, **Routing & Switching**, and **IT Network System Administration**
 - 📍 Based in Indonesia
